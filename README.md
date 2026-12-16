@@ -163,3 +163,9 @@ If you like the project, you can become a sponsor at [Open Collective](https://o
 Last but not least, we're thankful to these companies for offering their services for free:
 
 [![Vercel](./.github/assets/vercel.svg)](https://vercel.com) [![Sentry](./.github/assets/sentry.svg)](https://sentry.io) [![Crowdin](./.github/assets/crowdin.svg)](https://crowdin.com)
+
+## Setup on Crige
+
+This repository is a copy of https://github.com/excalidraw/excalidraw (Excalidraw), packaged so it can be added from the Crige marketplace. Install the packages with `pnpm install`, then build with `pnpm run build:app:docker` (the build without analytics). The built app is written to `excalidraw-app/build`, which is the folder that is served.
+
+Licence: MIT. See the LICENSE file.
